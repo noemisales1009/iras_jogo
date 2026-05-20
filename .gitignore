@@ -1,0 +1,8 @@
+ai-game-spritesheets/
+ai-pixel-snapped-game-sprites/
+vibe-isometric-sprites/
+previews/
+
+Thumbs.db
+.DS_Store
+*.tmp
